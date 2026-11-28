@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Vehicle Details | Unique New York</title>
+    <meta
+      name="description"
+      content="Explore vehicle photography, specifications and daily demonstration rates."
+    />
+    <meta property="og:title" content="Vehicle Details | Unique" />
+    <meta
+      property="og:description"
+      content="Explore vehicle photography, specifications and daily demonstration rates."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/hero/porsche-911.webp" />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script type="module" src="js/site.js"></script>
+    <script type="module" src="js/vehicle.js"></script>
+  </head>
+  <body data-page="vehicle">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" aria-label="Unique home" href="index.html"
+        ><span class="mark" aria-hidden="true"
+          ><svg viewBox="0 0 34 32" fill="none">
+            <path
+              d="M3 3v12c0 17 28 17 28 0V3M9 3v12c0 9 16 9 16 0V3"
+              stroke="currentColor"
+              stroke-width="2.4"
+            /></svg></span
+        ><span>UNIQUE</span></a
+      >
+      <nav id="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="fleet.html">The Fleet</a
+        ><a href="services.html">Services</a><a href="about.html">About</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="reserve" href="booking.html"
+          >Reserve <span>a vehicle</span>
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/ui.svg#up"></use></svg></a
+        ><button
+          id="menu"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/ui.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section id="vehicle-content" aria-live="polite">
+        <p class="section">Loading vehicle details…</p>
+      </section>
+      <dialog id="lightbox">
+        <button aria-label="Close gallery" class="light-close">
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/ui.svg#close"></use>
+          </svg></button
+        ><img alt="" />
+        <div class="light-tools"></div>
+      </dialog>
+    </main>
+    <aside class="book-strip">
+      <h2>Ready for the road?</h2>
+      <a class="btn gold" href="booking.html"
+        >Reserve a vehicle
+        <svg class="icon" aria-hidden="true">
+          <use href="assets/icons/ui.svg#up"></use></svg
+      ></a>
+    </aside>
+    <footer>
+      <div>
+        <a class="brand" href="index.html"
+          ><span class="mark" aria-hidden="true"
+            ><svg viewBox="0 0 34 32" fill="none">
+              <path
+                d="M3 3v12c0 17 28 17 28 0V3M9 3v12c0 9 16 9 16 0V3"
+                stroke="currentColor"
+                stroke-width="2.4"
+              /></svg></span
+          ><span>UNIQUE</span></a
+        >
+        <p>Premium car rental<br />New York, New York</p>
+      </div>
+      <div>
+        <strong>Explore</strong><a href="fleet.html">The fleet</a
+        ><a href="about.html">Our story</a><a href="services.html">Services</a>
+      </div>
+      <div>
+        <strong>Plan your drive</strong><a href="booking.html">Reservations</a
+        ><a href="contact.html">Contact &amp; FAQ</a
+        ><a href="fleet.html?saved=1">Favourites</a>
+      </div>
+      <small>Unique · Frontend demonstration. Rates shown in USD.</small>
+    </footer>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

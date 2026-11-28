@@ -1,283 +1,279 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Unique - Premium Car Rental in New York</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80">
-    
-    <!-- Navigation -->
-    <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#">
-                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
-                    <path d="M10 16C10 12.686 12.686 10 16 10V10C19.314 10 22 12.686 22 16V16C22 19.314 19.314 22 16 22V22C12.686 22 10 19.314 10 16V16Z" stroke="currentColor" stroke-width="2"/>
-                    <circle cx="16" cy="16" r="3" fill="currentColor"/>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Premium Car Rental in New York | Unique New York</title>
+    <meta
+      name="description"
+      content="Explore the Unique luxury car collection and plan a New York drive."
+    />
+    <meta
+      property="og:title"
+      content="Premium Car Rental in New York | Unique"
+    />
+    <meta
+      property="og:description"
+      content="Explore the Unique luxury car collection and plan a New York drive."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/hero/porsche-911.webp" />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script defer src="js/vendor/motion.js"></script>
+    <script type="module" src="js/site.js"></script>
+    <script type="module" src="js/home.js"></script>
+  </head>
+  <body data-page="index">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" aria-label="Unique home" href="index.html"
+        ><span class="mark" aria-hidden="true"
+          ><svg viewBox="0 0 34 32" fill="none">
+            <path
+              d="M3 3v12c0 17 28 17 28 0V3M9 3v12c0 9 16 9 16 0V3"
+              stroke="currentColor"
+              stroke-width="2.4"
+            /></svg></span
+        ><span>UNIQUE</span></a
+      >
+      <nav id="nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a
+        ><a href="fleet.html">The Fleet</a><a href="services.html">Services</a
+        ><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="reserve" href="booking.html"
+          >Reserve <span>a vehicle</span>
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/ui.svg#up"></use></svg></a
+        ><button
+          id="menu"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/ui.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" aria-label="Featured vehicle">
+        <picture id="hero-picture"
+          ><source
+            media="(max-width:650px)"
+            srcset="assets/images/hero/porsche-911-mobile.webp" />
+          <img
+            class="hero-image"
+            fetchpriority="high"
+            src="assets/images/hero/porsche-911.webp"
+            alt="Silver Porsche 911 GT3 outside a New York architectural pavilion"
+        /></picture>
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow ruled">New York &nbsp;/&nbsp; Premium car rental</p>
+          <h1>New York,<br /><em>in motion.</em></h1>
+          <p class="intro">
+            Extraordinary cars for the city and the open road.
+          </p>
+          <div class="actions">
+            <a class="btn gold" href="fleet.html"
+              >Explore the fleet
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/ui.svg#arrow"></use></svg></a
+            ><a class="text-link hero-link" href="booking.html"
+              >Reserve a vehicle
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/ui.svg#up"></use></svg
+            ></a>
+          </div>
+        </div>
+        <div class="hero-foot">
+          <a class="scroll-link" href="#collection"
+            ><svg class="icon" aria-hidden="true">
+              <use href="assets/icons/ui.svg#scroll"></use>
+            </svg>
+            Scroll to explore</a
+          >
+          <div class="featured">
+            <div>
+              <span class="eyebrow">Featured model</span
+              ><a id="featured-model" href="vehicle.html?id=porsche-911-gt3"
+                >Porsche 911 GT3</a
+              >
+            </div>
+            <div class="controls">
+              <button id="hero-prev" aria-label="Previous featured vehicle">
+                <svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/ui.svg#left"></use>
+                </svg></button
+              ><button id="hero-next" aria-label="Next featured vehicle">
+                <svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/ui.svg#right"></use>
                 </svg>
-                <span>Unique</span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto align-items-center">
-                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#fleet">Cars</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#features">Futures</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Help</a></li>
-                    <li class="nav-item ms-lg-3">
-                        <a href="#download" class="btn btn-dark btn-download">
-                            <i class="bi bi-apple"></i> Download App
-                        </a>
-                    </li>
-                </ul>
+              </button>
             </div>
+            <span id="hero-page">01 / 03</span>
+          </div>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-        <div class="container">
-            <div class="row align-items-center min-vh-100">
-                <div class="col-lg-5 hero-content">
-                    <h1 class="hero-title">Premium Car Rental in New York</h1>
-                    <p class="hero-subtitle">Don't deny yourself the pleasure of driving the best premium cars from around the world here and now</p>
-                    <a href="#fleet" class="btn btn-dark btn-lg btn-explore">Explore Fleet</a>
-                </div>
-                <div class="col-lg-7 hero-image-wrapper">
-                    <div class="hero-image">
-                        <img src="images/hero-porsche.png" alt="Premium Porsche Convertible" class="img-fluid">
-                    </div>
-                    <div class="geometric-pattern">
-                        <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="50" cy="50" r="4" fill="#E5E5E5"/>
-                            <circle cx="350" cy="80" r="4" fill="#E5E5E5"/>
-                            <circle cx="300" cy="200" r="4" fill="#E5E5E5"/>
-                            <circle cx="100" cy="300" r="4" fill="#E5E5E5"/>
-                            <circle cx="380" cy="350" r="4" fill="#E5E5E5"/>
-                            <path d="M50 50L200 150L350 80" stroke="#E5E5E5" stroke-width="1"/>
-                            <path d="M200 150L300 200" stroke="#E5E5E5" stroke-width="1"/>
-                            <path d="M200 150L100 300" stroke="#E5E5E5" stroke-width="1"/>
-                            <polygon points="200,140 210,160 190,160" fill="#333"/>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-            <!-- Brand Logos -->
-            <div class="brand-logos">
-                <div class="brand-logo"><i class="bi bi-car-front"></i></div>
-                <div class="brand-logo"><i class="bi bi-car-front-fill"></i></div>
-                <div class="brand-logo"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
-                <div class="brand-logo"><i class="bi bi-ev-front"></i></div>
-                <div class="brand-logo active"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" fill="none"/></svg></div>
-                <div class="brand-logo"><i class="bi bi-car-front"></i></div>
-                <div class="brand-logo"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><ellipse cx="12" cy="12" rx="10" ry="6" stroke="currentColor" stroke-width="2" fill="none"/></svg></div>
-                <div class="brand-logo"><i class="bi bi-lightning-charge"></i></div>
-                <a href="#fleet" class="brand-logo arrow"><i class="bi bi-arrow-right"></i></a>
-            </div>
+      </section>
+      <section class="section" id="collection">
+        <p class="eyebrow ruled">The collection</p>
+        <div class="section-head">
+          <h2>Choose your <em>drive.</em></h2>
+          <a class="text-link" href="fleet.html"
+            >View all vehicles
+            <svg class="icon" aria-hidden="true">
+              <use href="assets/icons/ui.svg#up"></use></svg
+          ></a>
         </div>
-    </section>
-
-    <!-- Modern App Section -->
-    <section id="about" class="app-section">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6 app-mockups">
-                    <div class="phone-mockup phone-1">
-                        <img src="images/app-mockup-1.png" alt="Car Rental App" class="img-fluid">
-                    </div>
-                    <div class="phone-mockup phone-2">
-                        <img src="images/app-mockup-2.png" alt="Car Rental App Map" class="img-fluid">
-                    </div>
-                </div>
-                <div class="col-lg-6 app-content">
-                    <span class="section-label">CONVENIENT INTERACTION</span>
-                    <h2 class="section-title">Modern App</h2>
-                    <p class="section-text">We developed a simple and functional app. It is built in such a way as to simplify the problem of the car selection and rental process. View the location, statement, and other information about each of the vehicles in one click.</p>
-                    <a href="#download" class="btn btn-dark btn-download-lg">
-                        <i class="bi bi-apple"></i> Download App
-                    </a>
-                </div>
-            </div>
+        <div
+          class="track"
+          tabindex="0"
+          aria-label="featured-fleet vehicles"
+          id="featured-fleet"
+        ></div>
+        <div class="track-tools" data-track="featured-fleet"></div>
+      </section>
+      <section class="story" id="beyond">
+        <div class="story-stage">
+          <div id="story-frames"></div>
+          <div class="story-info">
+            <p class="eyebrow ruled">
+              Porsche 911 GT3 &nbsp;/&nbsp; Design study
+            </p>
+            <h2>Beyond the <em>drive.</em></h2>
+            <div class="story-meter"><b></b></div>
+            <p id="story-caption"></p>
+            <a
+              id="story-reserve"
+              href="booking.html?id=porsche-911-gt3"
+              class="text-link"
+              hidden
+              >Reserve this vehicle
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/ui.svg#up"></use></svg
+            ></a>
+            <div id="story-controls"></div>
+          </div>
         </div>
-    </section>
-
-    <!-- Vehicle Fleet Section -->
-    <section id="fleet" class="fleet-section">
-        <div class="container">
-            <div class="section-header text-center">
-                <span class="section-label">ONLY THE BEST CARS</span>
-                <h2 class="section-title">Our Vehicle Fleet</h2>
-                <p class="section-text">We provide our customers with the most incredible driving emotions.<br>That's why we have only world-class cars in our fleet.</p>
-            </div>
-            
-            <!-- Category Tabs -->
-            <div class="fleet-tabs">
-                <button class="tab-btn" data-category="premium">Premium</button>
-                <button class="tab-btn" data-category="coupe">Coupe</button>
-                <button class="tab-btn active" data-category="hypercars">Hypercars</button>
-                <button class="tab-btn" data-category="sportcar">Sportcar</button>
-                <button class="tab-btn" data-category="cabriolet">Cabriolet</button>
-                <button class="tab-btn" data-category="limousines">Limousines</button>
-            </div>
-            
-            <!-- Fleet Grid -->
-            <div class="fleet-grid">
-                <div class="fleet-row row-1">
-                    <div class="fleet-card large">
-                        <img src="images/car-bmw.jpg" alt="BMW M4" class="img-fluid">
-                        <div class="card-overlay">
-                            <h4>BMW M4</h4>
-                            <p>From $299/day</p>
-                        </div>
-                    </div>
-                    <div class="fleet-card large">
-                        <img src="images/car-porsche.jpg" alt="Porsche 911" class="img-fluid">
-                        <div class="card-overlay">
-                            <h4>Porsche 911 GT3</h4>
-                            <p>From $499/day</p>
-                        </div>
-                    </div>
-                    <div class="fleet-card large">
-                        <img src="images/car-corvette.jpg" alt="Corvette" class="img-fluid">
-                        <div class="card-overlay">
-                            <h4>Corvette C8</h4>
-                            <p>From $399/day</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="fleet-row row-2">
-                    <div class="fleet-card small">
-                        <img src="images/car-audi.jpg" alt="Audi R8" class="img-fluid">
-                        <div class="card-overlay">
-                            <h4>Audi R8</h4>
-                            <p>From $449/day</p>
-                        </div>
-                    </div>
-                    <div class="fleet-card small">
-                        <img src="images/car-lambo.jpg" alt="Lamborghini" class="img-fluid">
-                        <div class="card-overlay">
-                            <h4>Lamborghini</h4>
-                            <p>From $899/day</p>
-                        </div>
-                    </div>
-                    <div class="fleet-card small">
-                        <img src="images/car-mercedes.jpg" alt="Mercedes" class="img-fluid">
-                        <div class="card-overlay">
-                            <h4>Mercedes AMG</h4>
-                            <p>From $349/day</p>
-                        </div>
-                    </div>
-                    <div class="fleet-card small">
-                        <img src="images/car-lexus.jpg" alt="Lexus" class="img-fluid">
-                        <div class="card-overlay">
-                            <h4>Lexus LC 500</h4>
-                            <p>From $279/day</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="text-center mt-4">
-                <a href="#" class="show-all-link">Show All (83 models) <i class="bi bi-arrow-right"></i></a>
-            </div>
+      </section>
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow ruled">How it works</p>
+            <h2>From selection to <em>street.</em></h2>
+          </div>
         </div>
-    </section>
-
-    <!-- Key Features Section -->
-    <section id="features" class="features-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">TAKING CARE OF EVERY CLIENT</span>
-                <h2 class="section-title">Key Features</h2>
-                <p class="section-text">We are all about our client's comfort and safety. That's<br>why we provide the best service you can imagine.</p>
-            </div>
-            
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="bi bi-clock-history"></i>
-                    </div>
-                    <h4>24-hour car delivery</h4>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="bi bi-headset"></i>
-                    </div>
-                    <h4>24/7 technical support</h4>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="bi bi-lightning-charge"></i>
-                    </div>
-                    <h4>All models have a premium package</h4>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="bi bi-shield-check"></i>
-                    </div>
-                    <h4>Absolute confidentiality</h4>
-                </div>
-            </div>
+        <div class="steps">
+          <article>
+            <h3>Find your car</h3>
+            <p>
+              Start with the way you want to drive. Compare cabin space,
+              character and daily rates across the fleet.
+            </p>
+          </article>
+          <article>
+            <h3>Set your itinerary</h3>
+            <p>
+              Choose pickup and return times, a New York location and the
+              services that suit your trip.
+            </p>
+          </article>
+          <article>
+            <h3>Review your drive</h3>
+            <p>
+              See the full cost and save a reservation reference in the
+              demonstration planner.
+            </p>
+          </article>
         </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section id="download" class="cta-section">
-        <div class="container">
-            <div class="cta-box">
-                <h2>Drive with Unique Today</h2>
-                <p>Get the app to explore the world of premium cars - that's exciting</p>
-                <a href="#" class="btn btn-light btn-download-cta">
-                    <i class="bi bi-apple"></i> Download App
-                </a>
-            </div>
+      </section>
+      <section class="split dark">
+        <img
+          loading="lazy"
+          src="assets/images/story/cockpit.webp"
+          alt="A close view of the Porsche cockpit"
+        />
+        <div>
+          <p class="eyebrow ruled">Unique concierge</p>
+          <h2>A more personal <em>arrival.</em></h2>
+          <p>
+            Plan a curbside handover, an airport pickup or a car for a special
+            occasion. Start with the details that matter to you.
+          </p>
+          <a class="text-link" href="services.html"
+            >Explore services
+            <svg class="icon" aria-hidden="true">
+              <use href="assets/icons/ui.svg#up"></use></svg
+          ></a>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer id="contact" class="footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4 footer-brand">
-                    <a href="#" class="footer-logo">
-                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
-                            <path d="M10 16C10 12.686 12.686 10 16 10V10C19.314 10 22 12.686 22 16V16C22 19.314 19.314 22 16 22V22C12.686 22 10 19.314 10 16V16Z" stroke="currentColor" stroke-width="2"/>
-                            <circle cx="16" cy="16" r="3" fill="currentColor"/>
-                        </svg>
-                    </a>
-                    <div class="footer-links-inline">
-                        <a href="#">Terms</a>
-                        <a href="#">Privacy</a>
-                    </div>
-                </div>
-                <div class="col-lg-4 footer-links">
-                    <a href="#about">About Us</a>
-                    <a href="#fleet">Cars</a>
-                    <a href="#features">Futures</a>
-                    <a href="#contact">Help</a>
-                </div>
-                <div class="col-lg-4 footer-newsletter">
-                    <h5>Subscribe to News</h5>
-                    <form class="newsletter-form">
-                        <input type="email" placeholder="Your e-mail" class="form-control">
-                        <button type="submit" class="btn"><i class="bi bi-arrow-right"></i></button>
-                    </form>
-                </div>
-            </div>
+      </section>
+      <section class="section mobile-section">
+        <div>
+          <p class="eyebrow ruled">Mobile rental experience</p>
+          <h2>Your next drive,<br /><em>on hand.</em></h2>
+          <p>
+            Shortlist your favourites and plan pickup from your phone. Your
+            saved collection stays on this browser.
+          </p>
+          <a class="text-link" href="fleet.html?saved=1"
+            >Open my favourites
+            <svg class="icon" aria-hidden="true">
+              <use href="assets/icons/ui.svg#up"></use></svg
+          ></a>
         </div>
+        <div class="phone">
+          <span class="eyebrow">Unique &nbsp; / &nbsp; Collection</span
+          ><img
+            src="assets/images/hero/porsche-911-mobile.webp"
+            loading="lazy"
+            alt="Porsche 911 in the mobile collection preview"
+          /><strong>Porsche 911 GT3</strong
+          ><a href="vehicle.html?id=porsche-911-gt3"
+            >View vehicle
+            <svg class="icon" aria-hidden="true">
+              <use href="assets/icons/ui.svg#up"></use></svg
+          ></a>
+        </div>
+      </section>
+    </main>
+    <aside class="book-strip">
+      <h2>Ready for the road?</h2>
+      <a class="btn gold" href="booking.html"
+        >Reserve a vehicle
+        <svg class="icon" aria-hidden="true">
+          <use href="assets/icons/ui.svg#up"></use></svg
+      ></a>
+    </aside>
+    <footer>
+      <div>
+        <a class="brand" href="index.html"
+          ><span class="mark" aria-hidden="true"
+            ><svg viewBox="0 0 34 32" fill="none">
+              <path
+                d="M3 3v12c0 17 28 17 28 0V3M9 3v12c0 9 16 9 16 0V3"
+                stroke="currentColor"
+                stroke-width="2.4"
+              /></svg></span
+          ><span>UNIQUE</span></a
+        >
+        <p>Premium car rental<br />New York, New York</p>
+      </div>
+      <div>
+        <strong>Explore</strong><a href="fleet.html">The fleet</a
+        ><a href="about.html">Our story</a><a href="services.html">Services</a>
+      </div>
+      <div>
+        <strong>Plan your drive</strong><a href="booking.html">Reservations</a
+        ><a href="contact.html">Contact &amp; FAQ</a
+        ><a href="fleet.html?saved=1">Favourites</a>
+      </div>
+      <small>Unique · Frontend demonstration. Rates shown in USD.</small>
     </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/main.js"></script>
-</body>
+    <div id="toast" role="status"></div>
+  </body>
 </html>

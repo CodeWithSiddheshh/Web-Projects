@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact and Rental FAQ | Unique New York</title>
+    <meta
+      name="description"
+      content="Preview a concierge enquiry and find answers about New York rental planning."
+    />
+    <meta property="og:title" content="Contact and Rental FAQ | Unique" />
+    <meta
+      property="og:description"
+      content="Preview a concierge enquiry and find answers about New York rental planning."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/hero/porsche-911.webp" />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script type="module" src="js/site.js"></script>
+  </head>
+  <body data-page="contact">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" aria-label="Unique home" href="index.html"
+        ><span class="mark" aria-hidden="true"
+          ><svg viewBox="0 0 34 32" fill="none">
+            <path
+              d="M3 3v12c0 17 28 17 28 0V3M9 3v12c0 9 16 9 16 0V3"
+              stroke="currentColor"
+              stroke-width="2.4"
+            /></svg></span
+        ><span>UNIQUE</span></a
+      >
+      <nav id="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="fleet.html">The Fleet</a
+        ><a href="services.html">Services</a><a href="about.html">About</a
+        ><a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="reserve" href="booking.html"
+          >Reserve <span>a vehicle</span>
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/ui.svg#up"></use></svg></a
+        ><button
+          id="menu"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/ui.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="section subpage">
+        <div class="page-intro">
+          <p class="eyebrow ruled">Contact & FAQ</p>
+          <h1>Speak to <em>concierge.</em></h1>
+          <p>
+            Plan a New York handover or explore the rental policies below. The
+            enquiry form creates a local preview.
+          </p>
+        </div>
+        <div class="booking-layout">
+          <form id="contact" class="panel">
+            <h2>Your enquiry</h2>
+            <label
+              >Name<input
+                required
+                name="name"
+                autocomplete="name"
+                maxlength="100" /></label
+            ><label
+              >Email<input
+                required
+                type="email"
+                name="email"
+                autocomplete="email" /></label
+            ><label
+              >Message<textarea
+                name="message"
+                required
+                rows="4"
+                maxlength="2000"
+              ></textarea></label
+            ><button class="btn ink">
+              Preview enquiry
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/ui.svg#arrow"></use>
+              </svg></button
+            ><output id="enquiry"></output>
+          </form>
+          <div>
+            <p class="eyebrow ruled">New York service area</p>
+            <h2>City to <em>airport.</em></h2>
+            <p>
+              Explore pickups in Manhattan and Brooklyn, or plan an airport
+              handover at JFK or LaGuardia. For itinerary questions, prepare a
+              concierge enquiry here.
+            </p>
+            <h3>Rental questions</h3>
+            <details>
+              <summary>How are rates calculated?</summary>
+              <p>
+                Rates are illustrative USD prices per 24-hour period, rounded
+                up. Optional services appear separately in the estimate.
+              </p>
+            </details>
+            <details>
+              <summary>Can I return to a different location?</summary>
+              <p>
+                Yes. Select separate pickup and return points in the planner.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Is my reservation confirmed with a rental company?
+              </summary>
+              <p>
+                The planner generates a local demonstration reference. It does
+                not reserve inventory, collect payment or send email.
+              </p>
+            </details>
+            <details>
+              <summary>
+                What are the driving and insurance requirements?
+              </summary>
+              <p>
+                For an actual rental, confirm licence eligibility, insurance,
+                deposit and mileage limits directly with the provider before
+                pickup.
+              </p>
+            </details>
+            <details>
+              <summary>Where are my favourites stored?</summary>
+              <p>
+                Favourites are saved in this browser on this device. Contact
+                form details are never saved.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <aside class="book-strip">
+      <h2>Ready for the road?</h2>
+      <a class="btn gold" href="booking.html"
+        >Reserve a vehicle
+        <svg class="icon" aria-hidden="true">
+          <use href="assets/icons/ui.svg#up"></use></svg
+      ></a>
+    </aside>
+    <footer>
+      <div>
+        <a class="brand" href="index.html"
+          ><span class="mark" aria-hidden="true"
+            ><svg viewBox="0 0 34 32" fill="none">
+              <path
+                d="M3 3v12c0 17 28 17 28 0V3M9 3v12c0 9 16 9 16 0V3"
+                stroke="currentColor"
+                stroke-width="2.4"
+              /></svg></span
+          ><span>UNIQUE</span></a
+        >
+        <p>Premium car rental<br />New York, New York</p>
+      </div>
+      <div>
+        <strong>Explore</strong><a href="fleet.html">The fleet</a
+        ><a href="about.html">Our story</a><a href="services.html">Services</a>
+      </div>
+      <div>
+        <strong>Plan your drive</strong><a href="booking.html">Reservations</a
+        ><a href="contact.html">Contact &amp; FAQ</a
+        ><a href="fleet.html?saved=1">Favourites</a>
+      </div>
+      <small>Unique · Frontend demonstration. Rates shown in USD.</small>
+    </footer>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

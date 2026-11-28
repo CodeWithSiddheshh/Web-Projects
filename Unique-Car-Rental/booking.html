@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Plan a Reservation | Unique New York</title>
+    <meta
+      name="description"
+      content="Plan a New York car rental with an itemised demonstration estimate."
+    />
+    <meta property="og:title" content="Plan a Reservation | Unique" />
+    <meta
+      property="og:description"
+      content="Plan a New York car rental with an itemised demonstration estimate."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/hero/porsche-911.webp" />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script type="module" src="js/site.js"></script>
+    <script type="module" src="js/booking.js"></script>
+  </head>
+  <body data-page="booking">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" aria-label="Unique home" href="index.html"
+        ><span class="mark" aria-hidden="true"
+          ><svg viewBox="0 0 34 32" fill="none">
+            <path
+              d="M3 3v12c0 17 28 17 28 0V3M9 3v12c0 9 16 9 16 0V3"
+              stroke="currentColor"
+              stroke-width="2.4"
+            /></svg></span
+        ><span>UNIQUE</span></a
+      >
+      <nav id="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="fleet.html">The Fleet</a
+        ><a href="services.html">Services</a><a href="about.html">About</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="reserve" href="booking.html" aria-current="page"
+          >Reserve <span>a vehicle</span>
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/ui.svg#up"></use></svg></a
+        ><button
+          id="menu"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/ui.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="section subpage">
+        <div class="page-intro">
+          <p class="eyebrow ruled">Reservations</p>
+          <h1>Plan your <em>drive.</em></h1>
+          <p>
+            Build a demonstration reservation. Rates are illustrative and no
+            payment is taken.
+          </p>
+        </div>
+        <div class="booking-layout">
+          <form id="booking-form" class="panel">
+            <h2>Your itinerary</h2>
+            <label>Vehicle<select name="vehicle" required></select></label>
+            <div class="fields">
+              <label
+                >Pickup location<select name="pickupLocation">
+                  <option>Manhattan</option>
+                  <option>Brooklyn</option>
+                  <option>JFK Airport</option>
+                  <option>LaGuardia Airport</option>
+                </select></label
+              ><label
+                >Return location<select name="returnLocation">
+                  <option>Manhattan</option>
+                  <option>Brooklyn</option>
+                  <option>JFK Airport</option>
+                  <option>LaGuardia Airport</option>
+                </select></label
+              ><label
+                >Pickup date<input
+                  type="date"
+                  required
+                  name="startDate" /></label
+              ><label
+                >Pickup time<input
+                  type="time"
+                  required
+                  name="startTime"
+                  value="10:00" /></label
+              ><label
+                >Return date<input type="date" required name="endDate" /></label
+              ><label
+                >Return time<input
+                  type="time"
+                  required
+                  name="endTime"
+                  value="10:00"
+              /></label>
+            </div>
+            <small
+              >All times are local to New York. Partial days are billed as full
+              days.</small
+            >
+            <fieldset>
+              <legend>Optional services</legend>
+              <label class="check"
+                ><input type="checkbox" name="delivery" /> Vehicle delivery ·
+                $75 per rental</label
+              ><label class="check"
+                ><input type="checkbox" name="driver" /> Additional driver · $25
+                per day</label
+              >
+            </fieldset>
+            <button class="btn ink">
+              Review reservation
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/ui.svg#arrow"></use>
+              </svg>
+            </button>
+          </form>
+          <aside class="panel summary" id="summary" aria-live="polite"></aside>
+        </div>
+        <div id="review" hidden class="panel"></div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <a class="brand" href="index.html"
+          ><span class="mark" aria-hidden="true"
+            ><svg viewBox="0 0 34 32" fill="none">
+              <path
+                d="M3 3v12c0 17 28 17 28 0V3M9 3v12c0 9 16 9 16 0V3"
+                stroke="currentColor"
+                stroke-width="2.4"
+              /></svg></span
+          ><span>UNIQUE</span></a
+        >
+        <p>Premium car rental<br />New York, New York</p>
+      </div>
+      <div>
+        <strong>Explore</strong><a href="fleet.html">The fleet</a
+        ><a href="about.html">Our story</a><a href="services.html">Services</a>
+      </div>
+      <div>
+        <strong>Plan your drive</strong><a href="booking.html">Reservations</a
+        ><a href="contact.html">Contact &amp; FAQ</a
+        ><a href="fleet.html?saved=1">Favourites</a>
+      </div>
+      <small>Unique · Frontend demonstration. Rates shown in USD.</small>
+    </footer>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

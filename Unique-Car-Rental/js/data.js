@@ -1,0 +1,183 @@
+// Daily rates describe the frontend demonstration. Performance figures refer to the trim shown.
+const collection = [
+  {
+    id: "bmw-m4",
+    name: "BMW M4",
+    brand: "BMW",
+    category: "Sports coupe",
+    trim: "M4 Coupe · rear-wheel drive",
+    price: 299,
+    seats: 4,
+    transmission: "Manual",
+    engine: "3.0 L twin-turbo inline-six",
+    power: "473 hp",
+    acceleration: "4.1 s · 0–60 mph",
+    description:
+      "A long hood, four seats and a six-speed lever. The M4 makes the gear change part of the journey, from the first avenue to the last sweeping bend.",
+    highlights: [
+      "Six-speed manual gearbox",
+      "Rear-wheel drive",
+      "Four-seat cabin",
+    ],
+    source:
+      "https://www.bmwusa.com/vehicles/m-series/bmw-4-series-m-models/bmw-m4-coupe.html",
+  },
+  {
+    id: "porsche-911-gt3",
+    name: "Porsche 911 GT3",
+    brand: "Porsche",
+    category: "Sports coupe",
+    trim: "992.1 GT3 · PDK",
+    price: 499,
+    seats: 2,
+    transmission: "Automatic",
+    engine: "4.0 L naturally aspirated flat-six",
+    power: "502 hp",
+    acceleration: "3.2 s · 0–60 mph",
+    description:
+      "A fixed wing traces the roofline. Behind the seats, a naturally aspirated flat-six rises to 9,000 rpm. In the GT3, the soundtrack comes from within.",
+    highlights: [
+      "9,000 rpm redline",
+      "Seven-speed PDK",
+      "Double-wishbone front suspension",
+    ],
+    source:
+      "https://newsroom.porsche.com/en_US/2021/products/porsche-911-gt3-motorsport-technology-world-premiere-23656.html",
+  },
+  {
+    id: "audi-r8",
+    name: "Audi R8",
+    brand: "Audi",
+    category: "Supercar",
+    trim: "V10 Coupe RWD · 397 kW",
+    price: 449,
+    seats: 2,
+    transmission: "Automatic",
+    engine: "5.2 L naturally aspirated V10",
+    power: "540 PS",
+    acceleration: "3.7 s · 0–100 km/h",
+    description:
+      "The cabin sits just ahead of ten cylinders. From the low driving position, a brief pull on a paddle is all that separates one note of the V10 from the next.",
+    highlights: [
+      "Mid-engine layout",
+      "Seven-speed S tronic",
+      "Rear-wheel drive",
+    ],
+    source:
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/336/file_en/95f10728b67dbaf0047a50284095f3da19a1d4bb/eTechnische_Daten_Audi_R8V10_Coupe_RWD_397kW.pdf",
+  },
+  {
+    id: "corvette-c8",
+    name: "Chevrolet Corvette C8",
+    brand: "Chevrolet",
+    category: "Sports coupe",
+    trim: "Stingray Coupe · Z51",
+    price: 399,
+    seats: 2,
+    transmission: "Automatic",
+    engine: "6.2 L naturally aspirated V8",
+    power: "495 hp",
+    acceleration: "2.9 s · 0–60 mph",
+    description:
+      "The low nose gives the driver a clear view into a corner. An American small-block V8 sits behind the cockpit, a new perspective on a familiar Corvette sound.",
+    highlights: [
+      "Mid-mounted LT2 V8",
+      "Z51 Performance Package",
+      "Eight-speed dual-clutch gearbox",
+    ],
+    source:
+      "https://www.chevrolet.com/performance/previous-year/corvette/stingray",
+  },
+  {
+    id: "lamborghini-huracan",
+    name: "Lamborghini Huracán",
+    brand: "Lamborghini",
+    category: "Supercar",
+    trim: "EVO Coupe · all-wheel drive",
+    price: 899,
+    seats: 2,
+    transmission: "Automatic",
+    engine: "5.2 L naturally aspirated V10",
+    power: "640 CV",
+    acceleration: "2.9 s · 0–100 km/h",
+    description:
+      "From the low wedge of its nose to the hexagons in its cockpit, the Huracán wears its intentions openly. The engine delivers its full voice high in the rev range.",
+    highlights: [
+      "All-wheel steering",
+      "Seven-speed dual-clutch gearbox",
+      "All-wheel drive",
+    ],
+    source: "https://www.lamborghini.com/en-en/history/huracan-evo",
+  },
+  {
+    id: "mercedes-amg-gt",
+    name: "Mercedes-AMG GT",
+    brand: "Mercedes-AMG",
+    category: "Grand tourer",
+    trim: "GT 55 4MATIC+ · two-seat configuration",
+    price: 349,
+    seats: 2,
+    transmission: "Automatic",
+    engine: "4.0 L twin-turbo V8",
+    power: "469 hp",
+    acceleration: "3.8 s · 0–60 mph",
+    description:
+      "A long bonnet frames the view from the GT. With a twin-turbo V8 up front and a broad spread of torque, the car settles naturally into a long stretch of road.",
+    highlights: [
+      "Hand-assembled AMG V8",
+      "Nine-speed MCT transmission",
+      "Variable all-wheel drive",
+    ],
+    source: "https://www.mbusa.com/en/vehicles/model/gt/amg-gt-2-door/gt55r4",
+  },
+  {
+    id: "lexus-lc-500",
+    name: "Lexus LC 500",
+    brand: "Lexus",
+    category: "Grand tourer",
+    trim: "LC 500 Coupe · V8",
+    price: 279,
+    seats: 4,
+    transmission: "Automatic",
+    engine: "5.0 L naturally aspirated V8",
+    power: "471 hp",
+    acceleration: "4.4 s · 0–60 mph",
+    description:
+      "Broad shoulders give way to a close-fitting cockpit. Settle into the seat, ease onto the parkway and let the LC’s unhurried V8 cadence set the pace.",
+    highlights: [
+      "Ten-speed automatic",
+      "Magnesium paddle shifters",
+      "Active exhaust",
+    ],
+    source: "https://pressroom.lexus.com/whats-new-2024-lc-500-500h/",
+  },
+  {
+    id: "porsche-911-cabriolet",
+    name: "Porsche 911 Cabriolet",
+    brand: "Porsche",
+    category: "Convertible",
+    trim: "992.1 Carrera Cabriolet · PDK",
+    price: 429,
+    seats: 4,
+    transmission: "Automatic",
+    engine: "3.0 L twin-turbo flat-six",
+    power: "379 hp",
+    acceleration: "4.2 s · 0–60 mph",
+    description:
+      "Lower the fabric roof and the city opens up. The Carrera Cabriolet pairs the familiar silhouette of a 911 with a clear line of sight to the sky.",
+    highlights: [
+      "Power-operated fabric roof",
+      "Eight-speed PDK",
+      "Compact 2+2 seating",
+    ],
+    source:
+      "https://newsroom.porsche.com/dam/jcr%3Ad0ef8d52-4b29-4946-842e-29cbb3c426fb/55%20-%20%202020%20911%20Carrera%20and%20Carrera%20Cabriolet.pdf",
+  },
+];
+
+export const vehicles = collection.map((vehicle) => ({
+  ...vehicle,
+  image: `assets/images/fleet/${vehicle.id}.webp`,
+  alternateImage: `assets/images/fleet/${vehicle.id}-alternate.webp`,
+  interior: `assets/images/fleet/${vehicle.id}-interior.webp`,
+}));
